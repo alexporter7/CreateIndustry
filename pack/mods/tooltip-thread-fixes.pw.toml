@@ -1,0 +1,13 @@
+name = "Tooltip Thread Fixes"
+filename = "tooltip_thread_fixes-1.21.1-1.0.6.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "add6dc1dd9073a95bc0fc072b19f8f5d5c8347d1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10403850
+project-id = 1848137

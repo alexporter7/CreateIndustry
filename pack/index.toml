@@ -1908,6 +1908,11 @@ hash = "0f88e2d34ce930a7c49139e9d849f05989a8f3bac24494e2c40184a2967d1cb2"
 metafile = true
 
 [[files]]
+file = "mods/tooltip-thread-fixes.pw.toml"
+hash = "6971d685ccb08209f1ccfba24659aaac664968291aa26815059f5ff3f4c65852"
+metafile = true
+
+[[files]]
 file = "mods/vs-hose-connectors.pw.toml"
 hash = "6c57a852b98e1ea73570fcd90f55092bd1d907a04e15d577c9e80ee984243bfa"
 metafile = true
