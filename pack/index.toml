@@ -1198,7 +1198,7 @@ hash = "c0c2b3df220bc53c0db4a64db03051511df2bf40ba0d04e5e3314801906909ba"
 
 [[files]]
 file = "kubejs/server_scripts/coal_fuel.js"
-hash = "f0fa48637b938870ea511d75593c771829ccad3b1b909e01d4ddcd7bf55777e9"
+hash = "719d7d1e3fdf8c681aae703e6122e1d22dcfd8b8aadd1b7145355806d373b687"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"
@@ -1961,10 +1961,6 @@ metafile = true
 file = "mods/yungs-better-witch-huts.pw.toml"
 hash = "d317ae642bfabd802297f61ab7f9e8fa0d01f634a86a0fb5662f921eb253e6d9"
 metafile = true
-
-[[files]]
-file = "tacz/Create-Armorer-v1.2.0.2-for120.zip"
-hash = "59a172c1c98858c62c516b1eee2fca3f94f87d933b1d71808dfe23effcc977e1"
 
 [[files]]
 file = "tacz/TTI_Gunpack-v1.0.0.zip"
