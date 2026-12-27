@@ -1878,6 +1878,11 @@ hash = "52c25003bd69d39ac3b1873369ef63f73cbfcacc3496baebfc225a49dcc11dbd"
 metafile = true
 
 [[files]]
+file = "mods/spark.pw.toml"
+hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
+metafile = true
+
+[[files]]
 file = "mods/strut-your-stuff.pw.toml"
 hash = "ecab9cf45fda7a1946e688ae6fa27deeb43b3a609cf9842008c2d53f75589f1e"
 metafile = true
