@@ -1,0 +1,13 @@
+name = "Sable Photomancy"
+filename = "sable-photomancy-1.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2bd3a749c59bc4f5ad17b2d25adae6588ea09fba"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10565364
+project-id = 1526951

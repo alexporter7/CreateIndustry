@@ -1,0 +1,13 @@
+name = "Sable Schematic Compat"
+filename = "sable-schematics-0.2.44-direct-dbs-hook.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a44cafb56959f450c357a8b66a7dc4bf19b75022"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9005786
+project-id = 1685359

@@ -1,0 +1,5 @@
+[instruments]
+	#Weather and season sources the instruments don't ask, by id: "thermoo", "sereneseasons", "cold_sweat",
+	#"pmweather", "projectatmosphere", "petrichor", "hoarfrost".
+	#Without a source for a quantity the instruments estimate it from vanilla.
+	disabledSources = []

@@ -1,0 +1,13 @@
+name = "Create Industry"
+author = "alexporter7"
+version = "0.4.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "f78df01aa459acc65959a38c4db4020d4fa949175a059f29593e7180cd6f81e8"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

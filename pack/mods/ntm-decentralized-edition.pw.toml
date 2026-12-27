@@ -1,0 +1,13 @@
+name = "NTM: Decentralized Edition"
+filename = "ntm-decentralized-neoforge-1.21.1-1.0.0-beta.16.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7ed3305d1fd126888b9bc897d96f255ad650947d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10043078
+project-id = 1719854

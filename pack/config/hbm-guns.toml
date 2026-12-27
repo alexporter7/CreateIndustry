@@ -1,0 +1,307 @@
+[guns]
+	# Default: 30.0
+	# Range: 0.0 ~ 1000000.0
+	gun_double_barrel_damage = 30.0
+	# Default: 45.0
+	# Range: 0.0 ~ 1000000.0
+	gun_sacred_dragon_damage = 45.0
+	# Default: 100.0
+	# Range: 0.0 ~ 1000000.0
+	gun_heretic_damage = 100.0
+	# Default: 16.0
+	# Range: 0.0 ~ 1000000.0
+	gun_mares_leg_damage = 16.0
+	# Default: 16.0
+	# Range: 0.0 ~ 1000000.0
+	gun_mares_leg_akimbo_left_damage = 16.0
+	# Default: 16.0
+	# Range: 0.0 ~ 1000000.0
+	gun_mares_leg_akimbo_right_damage = 16.0
+	# Default: 48.0
+	# Range: 0.0 ~ 1000000.0
+	gun_broken_damage = 48.0
+	# Default: 16.0
+	# Range: 0.0 ~ 1000000.0
+	gun_liberator_damage = 16.0
+	# Default: 32.0
+	# Range: 0.0 ~ 1000000.0
+	gun_spas_damage = 32.0
+	# Default: 48.0
+	# Range: 0.0 ~ 1000000.0
+	gun_autoshotgun_damage = 48.0
+	# Default: 50.0
+	# Range: 0.0 ~ 1000000.0
+	gun_shredder_damage = 50.0
+	# Default: 64.0
+	# Range: 0.0 ~ 1000000.0
+	gun_sexy_damage = 64.0
+	# Default: 2.0
+	# Range: 0.0 ~ 1000000.0
+	gun_am180_damage = 2.0
+	# Default: 12.5
+	# Range: 0.0 ~ 1000000.0
+	gun_starf_damage = 12.5
+	# Default: 12.5
+	# Range: 0.0 ~ 1000000.0
+	gun_starf_akimbo_left_damage = 12.5
+	# Default: 12.5
+	# Range: 0.0 ~ 1000000.0
+	gun_starf_akimbo_right_damage = 12.5
+	# Default: 7.5
+	# Range: 0.0 ~ 1000000.0
+	gun_light_revolver_damage = 7.5
+	# Default: 12.5
+	# Range: 0.0 ~ 1000000.0
+	gun_atlas_damage = 12.5
+	# Default: 15.0
+	# Range: 0.0 ~ 1000000.0
+	gun_dani_celestial_damage = 15.0
+	# Default: 15.0
+	# Range: 0.0 ~ 1000000.0
+	gun_dani_lunar_damage = 15.0
+	# Default: 100.0
+	# Range: 0.0 ~ 1000000.0
+	gun_aberrator_damage = 100.0
+	# Default: 100.0
+	# Range: 0.0 ~ 1000000.0
+	gun_eott_left_damage = 100.0
+	# Default: 100.0
+	# Range: 0.0 ~ 1000000.0
+	gun_eott_right_damage = 100.0
+	# Default: 15.0
+	# Range: 0.0 ~ 1000000.0
+	gun_flare_damage = 15.0
+	# Default: 20.0
+	# Range: 0.0 ~ 1000000.0
+	gun_congo_lake_damage = 20.0
+	# Default: 25.0
+	# Range: 0.0 ~ 1000000.0
+	gun_mk108_damage = 25.0
+	# Default: 10.0
+	# Range: 0.0 ~ 1000000.0
+	gun_henry_damage = 10.0
+	# Default: 20.0
+	# Range: 0.0 ~ 1000000.0
+	gun_lincoln_damage = 20.0
+	# Default: 50.0
+	# Range: 0.0 ~ 1000000.0
+	gun_counter_damage = 50.0
+	# Default: 15.0
+	# Range: 0.0 ~ 1000000.0
+	gun_heavy_revolver_damage = 15.0
+	# Default: 30.0
+	# Range: 0.0 ~ 1000000.0
+	gun_lilmac_damage = 30.0
+	# Default: 30.0
+	# Range: 0.0 ~ 1000000.0
+	gun_protege_damage = 30.0
+	# Default: 25.0
+	# Range: 0.0 ~ 1000000.0
+	gun_hangman_damage = 25.0
+	# Default: 10.0
+	# Range: 0.0 ~ 1000000.0
+	gun_hangman_smack_damage = 10.0
+	# Default: 30.0
+	# Range: 0.0 ~ 1000000.0
+	gun_anti_materiel_damage = 30.0
+	# Default: 50.0
+	# Range: 0.0 ~ 1000000.0
+	gun_subtlety_damage = 50.0
+	# Default: 45.0
+	# Range: 0.0 ~ 1000000.0
+	gun_penance_damage = 45.0
+	# Default: 7.5
+	# Range: 0.0 ~ 1000000.0
+	gun_m2_damage = 7.5
+	# Default: 5.0
+	# Range: 0.0 ~ 1000000.0
+	gun_assault_rifle_damage = 5.0
+	# Default: 7.5
+	# Range: 0.0 ~ 1000000.0
+	gun_zebra_damage = 7.5
+	# Default: 10.0
+	# Range: 0.0 ~ 1000000.0
+	gun_stg77_damage = 10.0
+	# Default: 15.0
+	# Range: 0.0 ~ 1000000.0
+	gun_bolter_damage = 15.0
+	# Default: 15.0
+	# Range: 0.0 ~ 1000000.0
+	gun_carbine_damage = 15.0
+	# Default: 15.0
+	# Range: 0.0 ~ 1000000.0
+	gun_carbine_bayonet_damage = 15.0
+	# Default: 6.0
+	# Range: 0.0 ~ 1000000.0
+	gun_minigun_damage = 6.0
+	# Default: 12.0
+	# Range: 0.0 ~ 1000000.0
+	gun_lacunae_damage = 12.0
+	# Default: 6.0
+	# Range: 0.0 ~ 1000000.0
+	gun_minigun_dual_left_damage = 6.0
+	# Default: 6.0
+	# Range: 0.0 ~ 1000000.0
+	gun_minigun_dual_right_damage = 6.0
+	# Default: 25.0
+	# Range: 0.0 ~ 1000000.0
+	gun_minigun_hell_damage = 25.0
+	# Default: 30.0
+	# Range: 0.0 ~ 1000000.0
+	gun_south_star_damage = 30.0
+	# Default: 15.0
+	# Range: 0.0 ~ 1000000.0
+	gun_south_star_bayonet_damage = 15.0
+	# Default: 3.0
+	# Range: 0.0 ~ 1000000.0
+	gun_greasegun_damage = 3.0
+	# Default: 25.0
+	# Range: 0.0 ~ 1000000.0
+	gun_long_pistol_damage = 25.0
+	# Default: 3.0
+	# Range: 0.0 ~ 1000000.0
+	gun_uzi_damage = 3.0
+	# Default: 3.0
+	# Range: 0.0 ~ 1000000.0
+	gun_uzi_akimbo_left_damage = 3.0
+	# Default: 3.0
+	# Range: 0.0 ~ 1000000.0
+	gun_uzi_akimbo_right_damage = 3.0
+	# Default: 25.0
+	# Range: 0.0 ~ 1000000.0
+	gun_tau_cannon_damage = 25.0
+	#Damage of the tau cannon's charged shot per charge unit (times the wear damage factor).
+	# Default: 5.0
+	# Range: 0.0 ~ 1000000.0
+	gun_tau_cannon_charge_damage = 5.0
+	# Default: 35.0
+	# Range: 0.0 ~ 1000000.0
+	gun_coilgun_damage = 35.0
+	# Default: 35.0
+	# Range: 0.0 ~ 1000000.0
+	gun_ni4ni_damage = 35.0
+	# Default: 5.0
+	# Range: 0.0 ~ 1000000.0
+	gun_pepperbox_damage = 5.0
+	# Default: 100.0
+	# Range: 0.0 ~ 1000000.0
+	gun_fatman_damage = 100.0
+	# Default: 10.0
+	# Range: 0.0 ~ 1000000.0
+	gun_drill_damage = 10.0
+	# Default: 35.0
+	# Range: 0.0 ~ 1000000.0
+	gun_tesla_cannon_damage = 35.0
+	# Default: 25.0
+	# Range: 0.0 ~ 1000000.0
+	gun_laser_pistol_damage = 25.0
+	# Default: 30.0
+	# Range: 0.0 ~ 1000000.0
+	gun_pew_pew_damage = 30.0
+	# Default: 30.0
+	# Range: 0.0 ~ 1000000.0
+	gun_morning_glory_damage = 30.0
+	# Default: 50.0
+	# Range: 0.0 ~ 1000000.0
+	gun_laser_rifle_damage = 50.0
+	# Default: 1.0
+	# Range: 0.0 ~ 1000000.0
+	gun_flamer_damage = 1.0
+	# Default: 1.5
+	# Range: 0.0 ~ 1000000.0
+	gun_topaz_damage = 1.5
+	# Default: 25.0
+	# Range: 0.0 ~ 1000000.0
+	gun_daybreaker_damage = 25.0
+	# Default: 1000.0
+	# Range: 0.0 ~ 1000000.0
+	gun_folly_damage = 1000.0
+	# Default: 25.0
+	# Range: 0.0 ~ 1000000.0
+	gun_panzerschreck_damage = 25.0
+	# Default: 35.0
+	# Range: 0.0 ~ 1000000.0
+	gun_stinger_damage = 35.0
+	# Default: 40.0
+	# Range: 0.0 ~ 1000000.0
+	gun_quadro_damage = 40.0
+	# Default: 15.0
+	# Range: 0.0 ~ 1000000.0
+	gun_fliegerfaust_damage = 15.0
+	# Default: 50.0
+	# Range: 0.0 ~ 1000000.0
+	gun_missile_launcher_damage = 50.0
+	# Default: 75.0
+	# Range: 0.0 ~ 1000000.0
+	gun_laser_damage = 75.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1000000.0
+	gun_extinguisher_damage = 0.0
+	# Default: 10.0
+	# Range: 0.0 ~ 1000000.0
+	gun_charge_thrower_damage = 10.0
+
+[power_armor]
+	# Default: 15.0
+	# Range: 0.0 ~ 1000000.0
+	melee_rpa_swings_damage = 15.0
+	# Default: 35.0
+	# Range: 0.0 ~ 1000000.0
+	melee_rpa_slap_damage = 35.0
+	#Damage multiplier against targets with 100 or more max health.
+	# Default: 2.5
+	# Range: 0.0 ~ 1000000.0
+	melee_rpa_large_mult = 2.5
+	# Default: 15.0
+	# Range: 0.0 ~ 1000000.0
+	melee_ncrpa_swings_damage = 15.0
+	# Default: 35.0
+	# Range: 0.0 ~ 1000000.0
+	melee_ncrpa_sweep_damage = 35.0
+	#Damage multiplier against targets with 100 or more max health.
+	# Default: 2.5
+	# Range: 0.0 ~ 1000000.0
+	melee_ncrpa_large_mult = 2.5
+	# Default: 25.0
+	# Range: 0.0 ~ 1000000.0
+	ranged_ncrpa_damage = 25.0
+
+[turrets]
+	# Default: 10.0
+	# Range: 0.0 ~ 1000000.0
+	turret_chekhov_damage = 10.0
+	# Default: 5.0
+	# Range: 0.0 ~ 1000000.0
+	turret_friendly_damage = 5.0
+	#Multiplier on the flamethrower damage, which depends on the fuel's heat energy (max 20).
+	# Default: 1.0
+	# Range: 0.0 ~ 1000000.0
+	turret_fritz_damage = 1.0
+	#Damage per hit, plus a random 0-1.
+	# Default: 2.0
+	# Range: 0.0 ~ 1000000.0
+	turret_howard_damage = 2.0
+	#Damage per hit, plus a random 0-1.
+	# Default: 2.0
+	# Range: 0.0 ~ 1000000.0
+	turret_methusalem_damage = 2.0
+	# Default: 50.0
+	# Range: 0.0 ~ 1000000.0
+	turret_jeremy_damage = 50.0
+	#Multiplier on the microwave damage of (black upgrades * 10 + red upgrades + 1).
+	# Default: 0.25
+	# Range: 0.0 ~ 1000000.0
+	turret_maxwell_damage = 0.25
+	# Default: 30.0
+	# Range: 0.0 ~ 1000000.0
+	turret_richard_damage = 30.0
+	# Default: 5.0
+	# Range: 0.0 ~ 1000000.0
+	turret_brown_damage = 5.0
+	# Default: 5.0
+	# Range: 0.0 ~ 1000000.0
+	turret_edwin_damage = 5.0
+	#Damage per shot, times a random 1-1.33.
+	# Default: 30.0
+	# Range: 0.0 ~ 1000000.0
+	turret_tauon_damage = 30.0

@@ -1,0 +1,13 @@
+name = "NTM DE: Space"
+filename = "ntm-de-space-neoforge-1.21.1-0.1.0-beta.6-hotfix.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "79836006bb336ef5ef0f4c3710c3c621a7b766b6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10134227
+project-id = 1751164
