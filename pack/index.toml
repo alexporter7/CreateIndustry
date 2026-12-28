@@ -986,7 +986,7 @@ hash = "31e10d7d574aabf8c7a2dab44213e0b13c16e72d274ed632a7287b20d16cbd97"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "a13ddfd2b9df9cf36f03ec62c2046d901b68219c1ec96ba7c951a426106b9860"
+hash = "1579e7f281230d33b8465b3aee5c70a1acd0d9386abdcf404102bb30e2de4b43"
 
 [[files]]
 file = "config/servercore/optimizations.yml"
@@ -1090,7 +1090,7 @@ hash = "2ff183f677136bd58ea448e62fb21f28388f27d06339e30088ce12d81a37223e"
 
 [[files]]
 file = "config/sta-radiation.toml"
-hash = "1fa750ed85b6b038eadedc051033aef88cb4159ca144c0ebef0c70c9fc9f696c"
+hash = "894f8aa355d4ebeb8d34d6abf98d6303f3f4d69536bce9426cd7db3503dd8175"
 
 [[files]]
 file = "config/sta-visuals-prompt-seen"

@@ -1,6 +1,66 @@
 # Changelog
 
-All releases of Create Industry target Minecraft 1.21.1 on NeoForge 21.1.268. Each section records the changes from the previous archive in `versions`.
+All releases of Create Industry target Minecraft 1.21.1 on NeoForge 21.1.268. Releases through version 0.4.0 record changes between archives in `versions`, and releases from version 0.4.1 onward record changes from the Packwiz repository in `pack`.
+
+## Version 0.4.5
+
+Version 0.4.5 increases the Packwiz mod count from 152 to 155. This release adds quality of life mods for fast leaf decay and right click crop harvesting.
+
+### Added mods
+
+Version 0.4.5 adds 3 Modrinth mods on both client and server.
+
+| Mod | Version | Side | Source |
+| --- | --- | --- | --- |
+| JamLib | 1.3.6+1.21.1 | Both | Modrinth |
+| Leaves Be Gone | v21.1.1-1.21.1-NeoForge | Both | Modrinth |
+| RightClickHarvest | 4.7.2-1.21.1 | Both | Modrinth |
+
+## Version 0.4.4
+
+Version 0.4.4 keeps the Packwiz mod count at 152. This release fixes a chunk generation deadlock during Chunky pregeneration and server shutdown.
+
+### World generation fixes
+
+- Version 0.4.4 adds 8 KubeJS datapack overrides under `pack/kubejs/data/regions_unexplored/worldgen/placed_feature` that remove the `lithostitched:in_structure` block predicate filter from `patch/ash_vents_inferno.json`, `patch/cave_bioshrooms.json`, `patch/dropleaf.json`, `patch/prismarite_cluster.json`, `patch/redstone_bud.json`, `patch/redstone_bulb.json`, `special/lava_fall.json`, and `special/overworld_lava_delta.json`.
+- Removing that filter eliminates blocking `ServerChunkCache.getChunk()` calls inside `Worker-Main` chunk generation threads, which stops Chunky stalls and `Saving worlds` shutdown hangs.
+
+## Version 0.4.3
+
+Version 0.4.3 increases the Packwiz mod count from 151 to 152. This release fixes an intermittent client startup crash during NeoForge parallel mod loading.
+
+### Added mods
+
+Version 0.4.3 adds 1 client side CurseForge mod.
+
+| Mod | Version | Side | Source |
+| --- | --- | --- | --- |
+| Tooltip Thread Fixes | 1.21.1-1.0.6 | Client | CurseForge |
+
+### Client fixes
+
+- Version 0.4.3 adds Tooltip Thread Fixes to stop the `Duplicate client extensions registration for Block{create:belt}` startup crash and Create Simulated tooltip threading crashes.
+
+## Version 0.4.2
+
+Version 0.4.2 increases the Packwiz mod count from 150 to 151. This release adds server profiling tools.
+
+### Added mods
+
+Version 0.4.2 adds 1 server side Modrinth mod.
+
+| Mod | Version | Side | Source |
+| --- | --- | --- | --- |
+| spark | 1.10.124-neoforge | Server | Modrinth |
+
+## Version 0.4.1
+
+Version 0.4.1 keeps the Packwiz mod count at 150 after the migration from Modrinth archives to Packwiz. This release fixes the coal creosote mixing recipe and removes an incompatible 1.20.1 gun pack.
+
+### Scripts and gun packs
+
+- Version 0.4.1 rewrites `pack/kubejs/server_scripts/coal_fuel.js` to use `event.custom` with the native Create 6.0.10 JSON schema so `#minecraft:coals` parses as item tags instead of fluid tags.
+- Version 0.4.1 removes `pack/tacz/Create-Armorer-v1.2.0.2-for120.zip` to clear Timeless and Classics Zero workbench JSON errors on 1.21.1.
 
 ## Version 0.4.0
 
