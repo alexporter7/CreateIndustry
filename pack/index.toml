@@ -1670,6 +1670,11 @@ hash = "087a42c3f98511846c6445351aa5fd6dea009707df2275794bf166fda0cd1d51"
 metafile = true
 
 [[files]]
+file = "mods/jamlib.pw.toml"
+hash = "750f4b552490779af147a9c70a558ab2aa1cbfd8331d5ad69efefa099854dfae"
+metafile = true
+
+[[files]]
 file = "mods/jei.pw.toml"
 hash = "ca26b3d8ec6a649a43f14745f84fa8d32824292692ff3555bd7c4e168bdc8817"
 metafile = true
@@ -1707,6 +1712,11 @@ metafile = true
 [[files]]
 file = "mods/ldlib.pw.toml"
 hash = "f2cde9e31e1547af4fd50f15960a175b384b547da41a993b02dea59619a9db67"
+metafile = true
+
+[[files]]
+file = "mods/leaves-be-gone.pw.toml"
+hash = "583a335211bc3a21bb379394344b67d64bffea421e7f7942c254903e1d607814"
 metafile = true
 
 [[files]]
@@ -1812,6 +1822,11 @@ metafile = true
 [[files]]
 file = "mods/rhino.pw.toml"
 hash = "c34d6e1f4e846e64cc52ac2667b0d07d85c73bf3c671435a7d30156329e75d22"
+metafile = true
+
+[[files]]
+file = "mods/rightclickharvest.pw.toml"
+hash = "bd3ede0049d2d81ea7e6d44504d88328354bf2a60f60dc4a319351c8acf76669"
 metafile = true
 
 [[files]]
