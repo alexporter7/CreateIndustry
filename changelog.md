@@ -2,6 +2,34 @@
 
 All releases of Create Industry target Minecraft 1.21.1 on NeoForge 21.1.268. Releases through version 0.4.0 record changes between archives in `versions`, and releases from version 0.4.1 onward record changes from the Packwiz repository in `pack`.
 
+## Version 0.4.8
+
+Version 0.4.8 keeps the Packwiz mod count at 155. This release replaces Nemo's Inventory Sorting with Inventory Tweaks: ReFoxed.
+
+### Added mods
+
+Version 0.4.8 adds 1 Modrinth mod on both client and server.
+
+| Mod | Version | Side | Source |
+| --- | --- | --- | --- |
+| Inventory Tweaks: ReFoxed | 1.21.1-1.4.0 | Both | Modrinth |
+
+### Removed mods
+
+Version 0.4.8 removes 1 client side Modrinth mod.
+
+| Mod | Version | Side | Source |
+| --- | --- | --- | --- |
+| Nemo's Inventory Sorting | 1.21.1-1.8.2.1 | Client | Modrinth |
+
+## Version 0.4.7
+
+Version 0.4.7 keeps the Packwiz mod count at 155. This release disables falling sky meteors in NTM: Decentralized Edition.
+
+### Configuration changes
+
+- Version 0.4.7 sets `enable_strikes`, `enable_showers`, and `enable_special` to `false` under `[meteors]` in `pack/config/hbm-gameplay.toml`.
+
 ## Version 0.4.6
 
 Version 0.4.6 keeps the Packwiz mod count at 155. This release tunes ServerCore to reduce entity tick load and space out world autosaves.
