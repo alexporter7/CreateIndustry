@@ -2,6 +2,16 @@
 
 All releases of Create Industry target Minecraft 1.21.1 on NeoForge 21.1.268. Releases through version 0.4.0 record changes between archives in `versions`, and releases from version 0.4.1 onward record changes from the Packwiz repository in `pack`.
 
+## Version 0.4.6
+
+Version 0.4.6 keeps the Packwiz mod count at 155. This release tunes ServerCore to reduce entity tick load and space out world autosaves.
+
+### Configuration changes
+
+- Version 0.4.6 enables `activation-range.enabled` and `activation-range.use-vertical-range` in `pack/config/servercore/config.yml` so distant mobs tick less often.
+- Version 0.4.6 enables `dynamic.enabled` and sets `dynamic.target-mspt` to `40` in `pack/config/servercore/config.yml`.
+- Version 0.4.6 raises `features.autosave-interval-seconds` from `300` to `600` in `pack/config/servercore/config.yml`.
+
 ## Version 0.4.5
 
 Version 0.4.5 increases the Packwiz mod count from 152 to 155. This release adds quality of life mods for fast leaf decay and right click crop harvesting.

@@ -277,10 +277,10 @@
 #Same as data/hbm/hbm/world_config/meteors.json in a datapack.
 #A line changed here from its default replaces the datapack's value.
 [meteors]
-	enable_strikes = true
-	enable_showers = true
+	enable_strikes = false
+	enable_showers = false
 	enable_tails = true
-	enable_special = true
+	enable_special = false
 	#Default: 360000
 	strike_chance = 360000
 	#Default: 18000

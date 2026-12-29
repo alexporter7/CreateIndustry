@@ -710,7 +710,7 @@ hash = "d7e31d9ba59a6931704dc1222c496ecb9ef00f2dafb236843979c9d054051e1a"
 
 [[files]]
 file = "config/hbm-gameplay.toml"
-hash = "5652813e0d55030760b16369c04ae1eaac2b239b6b51c40732491a4a454c948e"
+hash = "455d0f9c2e0fbaaac6a0a9cc7071d212d53327b8b5eb67cd761d02abb91bb16f"
 
 [[files]]
 file = "config/hbm-guns.toml"

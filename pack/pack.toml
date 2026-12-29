@@ -1,12 +1,12 @@
 name = "Create Industry"
 author = "alexporter7"
-version = "0.4.6"
+version = "0.4.7"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "ca9e356f9f47e3502c800df8ae4bdb6d3f6a6c0433e59a473f235d5e4f55c3a4"
+hash = "9b3a3c003fc2b23e8ed53315cba5f5903fef6478b8743f0441934adb075e9423"
 
 [versions]
 minecraft = "1.21.1"
