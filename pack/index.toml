@@ -1590,6 +1590,11 @@ hash = "e18bc5226647b7230346a5200d91f1dc3fb0d6a76f77c4de0bfd5bc24b50383e"
 metafile = true
 
 [[files]]
+file = "mods/ecliptic-seasons.pw.toml"
+hash = "724adeae459c5f204531b31a93cbda1a9a7fa6ecec8c6bef2149c4bd19b7fe61"
+metafile = true
+
+[[files]]
 file = "mods/enderio.pw.toml"
 hash = "fbaa66063d863a5ef7a49e7420188ea420a3fe823955de94d8fa2c55979fc044"
 metafile = true
@@ -1882,11 +1887,6 @@ metafile = true
 [[files]]
 file = "mods/searchables.pw.toml"
 hash = "c150b2a60128cad4bd32ea0d3106502241ad234f1ad355ad3b98d0ac82324589"
-metafile = true
-
-[[files]]
-file = "mods/serene-seasons.pw.toml"
-hash = "e08714eaf64303437b8b9f306ec7dc5434ccf6545cbde6b28d323ab04b4ca108"
 metafile = true
 
 [[files]]
