@@ -1305,11 +1305,6 @@ hash = "5884e03802d7d570da342d8c73aaa40d97e7bfb2a03ab9c01cdd1e6d293ce0a6"
 metafile = true
 
 [[files]]
-file = "mods/carry-on.pw.toml"
-hash = "3c9a48a1f77f77c5e3a7a8895841fc539068a41a4bc777a191fd9717ae3bf026"
-metafile = true
-
-[[files]]
 file = "mods/cc-tweaked.pw.toml"
 hash = "1892c67fb6bc82baac1ee06c8a7e3d653883b156317e91260caf9281500de904"
 metafile = true

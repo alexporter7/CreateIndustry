@@ -2,6 +2,18 @@
 
 All releases of Create Industry target Minecraft 1.21.1 on NeoForge 21.1.268. Releases through version 0.4.0 record changes between archives in `versions`, and releases from version 0.4.1 onward record changes from the Packwiz repository in `pack`.
 
+## Version 0.4.11
+
+Version 0.4.11 decreases the Packwiz mod count from 160 to 159. This release removes Carry On so Shift and right-click menus on Create: Aeroworks consoles and other modded blocks are not intercepted.
+
+### Removed mods
+
+Version 0.4.11 removes 1 Modrinth mod from both client and server.
+
+| Mod | Version | Side | Source |
+| --- | --- | --- | --- |
+| Carry On | 2.2.8 | Both | Modrinth |
+
 ## Version 0.4.10
 
 Version 0.4.10 keeps the Packwiz mod count at 160. This release replaces Serene Seasons with Ecliptic Seasons.

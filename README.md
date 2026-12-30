@@ -13,8 +13,8 @@ Create Industry is a personal modpack built for my own use. Others are welcome t
 | Minecraft version | `1.21.1` |
 | Mod loader | NeoForge `21.1.268` |
 | Java requirement | Java `21` |
-| Current version | `0.4.10` |
-| Tracked mods | `160` total, `147` shared, `11` client only, `2` server only |
+| Current version | `0.4.11` |
+| Tracked mods | `159` total, `146` shared, `11` client only, `2` server only |
 | Packwiz manifest | `https://raw.githubusercontent.com/alexporter7/CreateIndustry/master/pack/pack.toml` |
 
 ## Core mods and systems
@@ -69,7 +69,7 @@ java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercon
 | Path | Contents |
 | --- | --- |
 | `pack/` | Packwiz manifest, `index.toml`, mod metadata under `pack/mods/`, configs under `pack/config/`, KubeJS scripts under `pack/kubejs/`, and TaCZ gun packs under `pack/tacz/` |
-| `CHANGELOG.md` | Release history from version `0.0.1` through version `0.4.10` |
+| `CHANGELOG.md` | Release history from version `0.0.1` through version `0.4.11` |
 | `LICENSE` | CC0 1.0 Universal public domain dedication |
 | `.gitattributes` | Disables Git line ending conversion under `pack/` so Packwiz SHA-256 hashes stay consistent across Windows and Linux |
 
