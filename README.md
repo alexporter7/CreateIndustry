@@ -13,7 +13,7 @@ Create Industry is a personal modpack built for my own use. Others are welcome t
 | Minecraft version | `1.21.1` |
 | Mod loader | NeoForge `21.1.268` |
 | Java requirement | Java `21` |
-| Current version | `0.4.9` |
+| Current version | `0.4.10` |
 | Tracked mods | `160` total, `147` shared, `11` client only, `2` server only |
 | Packwiz manifest | `https://raw.githubusercontent.com/alexporter7/CreateIndustry/master/pack/pack.toml` |
 
@@ -22,7 +22,7 @@ Create Industry is a personal modpack built for my own use. Others are welcome t
 - **Mechanical engineering and vehicles.** Create 6.0.10 pairs with Create Aeronautics, Sable, Create Big Cannons, Create: Diesel Generators, Create: Power Loader, Steam 'n' Rails, Create Deep Seas, Create: Aeroworks, Create: Avionics, and Create Propulsion: Simulated.
 - **Nuclear tech, computing, and logistics.** NTM: Decentralized Edition, NTM DE: Space, Split the Atom, Applied Energistics 2, Ender IO, and CC: Tweaked cover late game power, space travel, storage networks, and programmable automation.
 - **Firearms and combat.** Timeless and Classics Zero ships with LesRaisins Tactical Equipments and the `TTI_Gunpack-v1.0.0.zip` gun pack in `pack/tacz`.
-- **World generation and exploration.** Regions Unexplored, Tectonic, Serene Seasons, Snow! Real Magic!, The Roads More Travelled, AdoraBuild: Structures, and YUNG's Better structure mods build terrain and structures.
+- **World generation and exploration.** Regions Unexplored, Tectonic, Ecliptic Seasons, Snow! Real Magic!, The Roads More Travelled, AdoraBuild: Structures, and YUNG's Better structure mods build terrain and structures.
 - **Chunk claiming and mapping.** FTB Chunks and FTB Teams manage team claims, JourneyMap Integration embeds chunk claiming into JourneyMap, and Create Big Cannons FTB Claims Protection blocks cannon shell damage inside protected claims.
 - **Rendering and server tools.** Clients run Sodium, Iris Shaders, Distant Horizons, Colorwheel, and Tooltip Thread Fixes. Servers run Chunky and spark alongside shared optimizations from Lithium, FerriteCore, ModernFix, and ServerCore.
 
@@ -69,7 +69,7 @@ java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercon
 | Path | Contents |
 | --- | --- |
 | `pack/` | Packwiz manifest, `index.toml`, mod metadata under `pack/mods/`, configs under `pack/config/`, KubeJS scripts under `pack/kubejs/`, and TaCZ gun packs under `pack/tacz/` |
-| `CHANGELOG.md` | Release history from version `0.0.1` through version `0.4.9` |
+| `CHANGELOG.md` | Release history from version `0.0.1` through version `0.4.10` |
 | `LICENSE` | CC0 1.0 Universal public domain dedication |
 | `.gitattributes` | Disables Git line ending conversion under `pack/` so Packwiz SHA-256 hashes stay consistent across Windows and Linux |
 

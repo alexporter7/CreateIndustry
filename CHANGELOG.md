@@ -2,6 +2,26 @@
 
 All releases of Create Industry target Minecraft 1.21.1 on NeoForge 21.1.268. Releases through version 0.4.0 record changes between archives in `versions`, and releases from version 0.4.1 onward record changes from the Packwiz repository in `pack`.
 
+## Version 0.4.10
+
+Version 0.4.10 keeps the Packwiz mod count at 160. This release replaces Serene Seasons with Ecliptic Seasons.
+
+### Added mods
+
+Version 0.4.10 adds 1 Modrinth mod on both client and server.
+
+| Mod | Version | Side | Source |
+| --- | --- | --- | --- |
+| Ecliptic Seasons | 0.15.6.2 | Both | Modrinth |
+
+### Removed mods
+
+Version 0.4.10 removes 1 Modrinth mod from both client and server.
+
+| Mod | Version | Side | Source |
+| --- | --- | --- | --- |
+| Serene Seasons | 10.1.0.9 | Both | Modrinth |
+
 ## Version 0.4.9
 
 Version 0.4.9 increases the Packwiz mod count from 155 to 160. This release adds FTB Chunks for team chunk claiming, JourneyMap Integration for in-map claiming, and Create Big Cannons claim protection.
