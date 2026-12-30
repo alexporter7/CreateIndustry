@@ -1400,6 +1400,11 @@ hash = "f69927875a213f577b692c71aad2766f48140820fbfcea320b9afcf42fe8aa42"
 metafile = true
 
 [[files]]
+file = "mods/create-big-cannons-ftb-claims-protection.pw.toml"
+hash = "7db1449bc0786a27783ff2bde737e1e19d3a82b9619e5c3f8880f95916ff7d65"
+metafile = true
+
+[[files]]
 file = "mods/create-big-cannons.pw.toml"
 hash = "f8c2334eb06dda015b6ea1f2a89ec90dc1a04b0e891d61d3b637efde4529c3e9"
 metafile = true
@@ -1630,6 +1635,21 @@ hash = "67f7b4ff6681b028e1a95917cfba7ae9e41d5fc53359b84e88168a83800469f7"
 metafile = true
 
 [[files]]
+file = "mods/ftb-chunks-forge.pw.toml"
+hash = "fb08c651a13d41fc8512e6cddff76ff5acc06aa8bf453930c769cdfabadf1242"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library-forge.pw.toml"
+hash = "7b6106fe1b2d49a4ef126c49bdc59259734ff6f0c69911aac9c45f6c1c86c4f1"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-forge.pw.toml"
+hash = "d1665d3000a0857df2d4ea5d3b3a6c5e2b0a60b0c83f8c0f30f05b5305b1878f"
+metafile = true
+
+[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "5ca45c52cf9a31d8b7d765e261d1d38d3e6b9b281d5b62320a0945099c0bc1c7"
 metafile = true
@@ -1682,6 +1702,11 @@ metafile = true
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "ca26b3d8ec6a649a43f14745f84fa8d32824292692ff3555bd7c4e168bdc8817"
+metafile = true
+
+[[files]]
+file = "mods/journeymap-integration.pw.toml"
+hash = "bb9fd09de77332694de434f2d38fd1dcad204c7d133fcc71013c8c7a5fbb7d2b"
 metafile = true
 
 [[files]]

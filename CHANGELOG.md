@@ -2,6 +2,22 @@
 
 All releases of Create Industry target Minecraft 1.21.1 on NeoForge 21.1.268. Releases through version 0.4.0 record changes between archives in `versions`, and releases from version 0.4.1 onward record changes from the Packwiz repository in `pack`.
 
+## Version 0.4.9
+
+Version 0.4.9 increases the Packwiz mod count from 155 to 160. This release adds FTB Chunks for team chunk claiming, JourneyMap Integration for in-map claiming, and Create Big Cannons claim protection.
+
+### Added mods
+
+Version 0.4.9 adds 5 mods. It pulls 3 from CurseForge and 2 from Modrinth.
+
+| Mod | Version | Side | Source |
+| --- | --- | --- | --- |
+| Create Big Cannons FTB Claims Protection | 1.1.0 | Both | Modrinth |
+| FTB Chunks | 2101.1.25 | Both | CurseForge |
+| FTB Library | 2101.1.41 | Both | CurseForge |
+| FTB Teams | 2101.1.12 | Both | CurseForge |
+| JourneyMap Integration | 1.21.1-1.9.1 | Client | Modrinth |
+
 ## Version 0.4.8
 
 Version 0.4.8 keeps the Packwiz mod count at 155. This release replaces Nemo's Inventory Sorting with Inventory Tweaks: ReFoxed.
