@@ -4,3 +4,7 @@ __pycache__/
 *.pyc
 Thumbs.db
 .DS_Store
+import_mrpack_to_packwiz.py
+modpack-context.pdf
+response-guidelines.md
+sync_overrides_to_packwiz.ps1

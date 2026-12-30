@@ -2,6 +2,10 @@
 
 Create Industry is a Packwiz modpack for Minecraft 1.21.1 on NeoForge 21.1.268. It combines Create mechanical automation, Create Aeronautics physics contraptions, NTM: Decentralized Edition nuclear progression, Applied Energistics 2 logistics, and Timeless and Classics Zero firearms.
 
+## Disclaimer
+
+Create Industry is a personal modpack built for my own use. Others are welcome to download, host, or modify it. Many scripts and documentation files in this repository, including this README, `CHANGELOG.md`, and KubeJS scripts, are AI generated. Keep that in mind before using or relying on files from this repository.
+
 ## Pack summary
 
 | Property | Value |
@@ -68,8 +72,6 @@ java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercon
 | `CHANGELOG.md` | Release history from version `0.0.1` through version `0.4.9` |
 | `LICENSE` | CC0 1.0 Universal public domain dedication |
 | `.gitattributes` | Disables Git line ending conversion under `pack/` so Packwiz SHA-256 hashes stay consistent across Windows and Linux |
-| `import_mrpack_to_packwiz.py` | Migration script used to convert earlier `.mrpack` archives into Packwiz `.pw.toml` entries |
-| `sync_overrides_to_packwiz.ps1` | Helper script for syncing local configs, KubeJS scripts, and TaCZ files into `pack/` |
 
 ## Updating the pack
 
