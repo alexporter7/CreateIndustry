@@ -2,6 +2,28 @@
 
 All releases of Create Industry target Minecraft 1.21.1 on NeoForge 21.1.268. Releases through version 0.4.0 record changes between archives in `versions`, and releases from version 0.4.1 onward record changes from the Packwiz repository in `pack`.
 
+## Version 0.4.13
+
+Version 0.4.13 increases the Packwiz mod count from 159 to 160. This release adds Contraption Lights for moving dynamic lighting on Create contraptions and Sable sub-levels, and updates 3 mods. Version 0.4.12 was skipped in Git history.
+
+### Added mods
+
+Version 0.4.13 adds 1 Modrinth mod on both client and server.
+
+| Mod | Version | Side | Source |
+| --- | --- | --- | --- |
+| Contraption Lights | 1.6.3 | Both | Modrinth |
+
+### Updated mods
+
+Version 0.4.13 updates 3 mods on both client and server.
+
+| Mod | Previous version | New version | Side | Source |
+| --- | --- | --- | --- | --- |
+| Create: Split the Atom | 0.7.1 | 0.8.0 | Both | CurseForge |
+| Drive-By-Wire with Sable | 0.2.9 | 0.3.0 | Both | Modrinth |
+| JourneyMap | 6.0.11 | 6.0.12 | Both | Modrinth |
+
 ## Version 0.4.11
 
 Version 0.4.11 decreases the Packwiz mod count from 160 to 159. This release removes Carry On so Shift and right-click menus on Create: Aeroworks consoles and other modded blocks are not intercepted.

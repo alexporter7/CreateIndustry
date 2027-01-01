@@ -1330,6 +1330,11 @@ hash = "6fd14a97896203dbb0588f23908fe6f43a09cc82eb6837cbb09d01c95a800b8f"
 metafile = true
 
 [[files]]
+file = "mods/contraption-lights.pw.toml"
+hash = "76f52f01d795e051e9ef2219d3b86b6d95d7e7c0ff65500df5cd3fe6c6bd18b8"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "b1a067b9ffa6fccc188f33e54f5cde4cc9d00f18e2b50c978e6b687b4ef74ec9"
 metafile = true
@@ -1501,7 +1506,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-split-the-atom.pw.toml"
-hash = "457417a088e9598f3bb66e1901164bd12eaaa7bea1ea92193510b657e2ff14cf"
+hash = "648c630a51e4f81154fac2e9b8c78e2045192ebdc38e9f17bcb3a5b3eb064151"
 metafile = true
 
 [[files]]
@@ -1576,7 +1581,7 @@ metafile = true
 
 [[files]]
 file = "mods/drive-by-wire-sable.pw.toml"
-hash = "85e556505fe5be1d43c15a312aa8e141fd1dce8d5056a6fff60feb1cd5d14095"
+hash = "dfcf0ef42d5dc33213781ebd3bc2c5e0debd9bb6540006d9941a02906fb33601"
 metafile = true
 
 [[files]]
@@ -1711,7 +1716,7 @@ metafile = true
 
 [[files]]
 file = "mods/journeymap.pw.toml"
-hash = "6e97b1e3dce01087316eeb0fb6654d59e12f11798f460d8455bffe647ad1c833"
+hash = "e79d9389902bd676ac25fb37937426fd2612deb3d44f51bd9d674114c70bf954"
 metafile = true
 
 [[files]]
